@@ -1,0 +1,16 @@
+{
+  "name": "Radara",
+  "short_name": "Radara",
+  "description": "AI chest X-ray screening software that flags likely tuberculosis for priority confirmatory testing, works offline at clinic level and syncs to a dashboard for TB programme managers. It is a triage and screening aid, not a diagnosis, and requires clinical validation and NAFDAC and other regulatory review before clinical use.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f6f8",
+  "theme_color": "#f3f6f8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
